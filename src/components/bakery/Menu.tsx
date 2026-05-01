@@ -8,11 +8,7 @@ import bananaBread from "@/assets/product-banana-bread.jpg";
 import chocChipMuffins from "@/assets/product-choc-chip-muffins.jpg";
 import doubleChocCookies from "@/assets/product-double-choc-cookies.jpg";
 
-<<<<<<< HEAD
-const items = [[
-=======
 const items = [
->>>>>>> 34274fb (update browserslist database)
   { img: basque, name: "Basque Cheesecake", desc: "Burnished, caramelised top with a creamy, custardy centre.", price: "100PHP", tag: "Signature" },
   { img: basqueSlice, name: "Basque Slice", desc: "A generous slice of our signature Basque — silky and rich.", price: "150PHP", tag: "Loved" },
   { img: pretzels, name: "Soft Pretzels", desc: "Hand-twisted, lye-bathed and baked till deeply golden.", price: "50PHP", tag: "Warm" },
