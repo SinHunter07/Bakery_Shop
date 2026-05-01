@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Warm cozy bakery palette — cream, blush, caramel */
+    --background: 36 40% 97%;          /* warm cream */
+    --foreground: 22 30% 18%;          /* deep cocoa */
+
+    --card: 36 50% 99%;
+    --card-foreground: 22 30% 18%;
+
+    --popover: 36 50% 99%;
+    --popover-foreground: 22 30% 18%;
+
+    --primary: 18 55% 42%;             /* caramel brown */
+    --primary-foreground: 36 50% 98%;
+
+    --secondary: 350 60% 92%;          /* blush pink */
+    --secondary-foreground: 18 55% 32%;
+
+    --muted: 36 30% 93%;
+    --muted-foreground: 22 15% 42%;
+
+    --accent: 14 70% 75%;              /* peach */
+    --accent-foreground: 22 35% 20%;
+
+    --destructive: 0 70% 50%;
+    --destructive-foreground: 36 50% 98%;
+
+    --border: 30 25% 86%;
+    --input: 30 25% 88%;
+    --ring: 18 55% 42%;
+
+    --radius: 1rem;
+
+    /* Bakery-specific tokens */
+    --cream: 36 50% 96%;
+    --blush: 350 70% 90%;
+    --rose: 348 55% 70%;
+    --caramel: 24 55% 45%;
+    --cocoa: 22 35% 22%;
+    --butter: 42 75% 88%;
+
+    --gradient-warm: linear-gradient(135deg, hsl(36 60% 95%) 0%, hsl(350 70% 92%) 50%, hsl(28 65% 88%) 100%);
+    --gradient-hero: linear-gradient(180deg, hsl(36 50% 97% / 0.4) 0%, hsl(36 50% 97% / 0.85) 100%);
+    --gradient-soft: linear-gradient(135deg, hsl(350 70% 95%), hsl(36 60% 96%));
+
+    --shadow-soft: 0 10px 40px -12px hsl(22 30% 30% / 0.15);
+    --shadow-warm: 0 20px 60px -20px hsl(18 55% 42% / 0.25);
+    --shadow-card: 0 4px 20px -4px hsl(22 30% 30% / 0.08);
+
+    --transition-smooth: cubic-bezier(0.4, 0, 0.2, 1);
+  }
+}
+
+@layer base {
+  * { @apply border-border; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-feature-settings: "ss01", "cv11";
+  }
+
+  h1, h2, h3, h4 {
+    @apply font-display tracking-tight;
+  }
+}
+
+@layer utilities {
+  .gradient-warm { background: var(--gradient-warm); }
+  .gradient-soft { background: var(--gradient-soft); }
+  .shadow-soft { box-shadow: var(--shadow-soft); }
+  .shadow-warm { box-shadow: var(--shadow-warm); }
+  .shadow-card { box-shadow: var(--shadow-card); }
+
+  .text-balance { text-wrap: balance; }
+}
