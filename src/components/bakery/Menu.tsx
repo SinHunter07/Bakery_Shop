@@ -8,15 +8,15 @@ import bananaBread from "@/assets/product-banana-bread.jpg";
 import chocChipMuffins from "@/assets/product-choc-chip-muffins.jpg";
 import doubleChocCookies from "@/assets/product-double-choc-cookies.jpg";
 
-const items = [
-  { img: basque, name: "Basque Cheesecake", desc: "Burnished, caramelised top with a creamy, custardy centre.", price: "$32", tag: "Signature" },
-  { img: basqueSlice, name: "Basque Slice", desc: "A generous slice of our signature Basque — silky and rich.", price: "$8", tag: "Loved" },
-  { img: pretzels, name: "Soft Pretzels", desc: "Hand-twisted, lye-bathed and baked till deeply golden.", price: "$5", tag: "Warm" },
-  { img: bagels, name: "Sesame Bagels", desc: "Boiled then baked, chewy crust crowned with toasted sesame.", price: "$4", tag: "Daily" },
-  { img: miniCheesecakes, name: "Mini Cheesecakes", desc: "Personal-size baked cheesecakes in rustic parchment cups.", price: "$6", tag: "Sweet" },
-  { img: bananaBread, name: "Choc Chip Banana Bread", desc: "Moist, ripe-banana loaf studded with melty chocolate chips.", price: "$10", tag: "Loved" },
-  { img: chocChipMuffins, name: "Choc Chip Muffins", desc: "Tall, bakery-style muffins loaded with milk chocolate chips.", price: "$4", tag: "Daily" },
-  { img: doubleChocCookies, name: "Double Chocolate Cookies", desc: "Fudgy cocoa cookies with pockets of dark chocolate chips.", price: "$3", tag: "Sweet" },
+const items = [[
+  { img: basque, name: "Basque Cheesecake", desc: "Burnished, caramelised top with a creamy, custardy centre.", price: "100PHP", tag: "Signature" },
+  { img: basqueSlice, name: "Basque Slice", desc: "A generous slice of our signature Basque — silky and rich.", price: "150PHP", tag: "Loved" },
+  { img: pretzels, name: "Soft Pretzels", desc: "Hand-twisted, lye-bathed and baked till deeply golden.", price: "50PHP", tag: "Warm" },
+  { img: bagels, name: "Sesame Bagels", desc: "Boiled then baked, chewy crust crowned with toasted sesame.", price: "200PHP", tag: "Daily" },
+  { img: miniCheesecakes, name: "Mini Cheesecakes", desc: "Personal-size baked cheesecakes in rustic parchment cups.", price: "150PHP", tag: "Sweet" },
+  { img: bananaBread, name: "Choc Chip Banana Bread", desc: "Moist, ripe-banana loaf studded with melty chocolate chips.", price: "80PHP", tag: "Loved" },
+  { img: chocChipMuffins, name: "Choc Chip Muffins", desc: "Tall, bakery-style muffins loaded with milk chocolate chips.", price: "100PHP", tag: "Daily" },
+  { img: doubleChocCookies, name: "Double Chocolate Cookies", desc: "Fudgy cocoa cookies with pockets of dark chocolate chips.", price: "120PHP", tag: "Sweet" },
 ];
 
 export const Menu = () => {
